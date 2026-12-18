@@ -1,0 +1,6 @@
+{
+  "name": "Pongal Kolam",
+  "description": "Tamil Nadu Pongal Kolam designs with Pulli dot guides, step-by-step drawing, symmetry practice studio, and Tamil & English language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
